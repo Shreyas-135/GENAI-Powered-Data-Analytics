@@ -44,9 +44,3 @@ The app works without an API key by using a local rule-based SQL generator. To e
 set OPENAI_API_KEY=your_api_key_here
 ```
 
-## Resume Bullets
-
-- Built a GenAI-powered analytics assistant enabling natural-language querying of business datasets.
-- Automated SQL generation and dashboard insights using GPT and LangChain.
-- Reduced manual reporting effort through AI-driven analytics workflows.
-
