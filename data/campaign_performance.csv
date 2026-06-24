@@ -1,0 +1,26 @@
+date,campaign,channel,region,spend,revenue,clicks,impressions,conversions
+2026-01-05,Search Brand Lift,Google Ads,North,4200,18900,8200,142000,390
+2026-01-12,Search Brand Lift,Google Ads,South,3950,16650,7600,136000,342
+2026-01-19,Search Brand Lift,Google Ads,West,4600,20950,8900,151000,421
+2026-01-26,Search Brand Lift,Google Ads,East,4100,17200,7900,139000,355
+2026-02-02,Social Retargeting,Meta,North,3600,15400,11200,188000,330
+2026-02-09,Social Retargeting,Meta,South,3400,13100,10100,176000,294
+2026-02-16,Social Retargeting,Meta,West,3800,16950,11900,194000,361
+2026-02-23,Social Retargeting,Meta,East,3500,14250,10600,181000,316
+2026-03-02,Product Launch Video,YouTube,North,6200,21100,9300,245000,275
+2026-03-09,Product Launch Video,YouTube,South,5800,18100,8700,232000,238
+2026-03-16,Product Launch Video,YouTube,West,6500,23600,9900,251000,306
+2026-03-23,Product Launch Video,YouTube,East,6000,19850,9100,240000,262
+2026-04-06,Partner Newsletter,Email,North,1200,9800,4100,52000,214
+2026-04-13,Partner Newsletter,Email,South,1100,8200,3700,48000,181
+2026-04-20,Partner Newsletter,Email,West,1250,10850,4300,55000,231
+2026-04-27,Partner Newsletter,Email,East,1150,9100,3900,50000,199
+2026-05-04,Enterprise Webinar,LinkedIn,North,5200,26800,5400,98000,188
+2026-05-11,Enterprise Webinar,LinkedIn,South,4900,22900,5100,91000,162
+2026-05-18,Enterprise Webinar,LinkedIn,West,5600,31200,5900,103000,214
+2026-05-25,Enterprise Webinar,LinkedIn,East,5100,24700,5300,96000,174
+2026-06-01,Affiliate Push,Affiliate,North,2800,17600,6200,87000,271
+2026-06-08,Affiliate Push,Affiliate,South,2600,14800,5800,82000,229
+2026-06-15,Affiliate Push,Affiliate,West,3000,20100,6600,90000,305
+2026-06-22,Affiliate Push,Affiliate,East,2750,16200,6000,85000,246
+
